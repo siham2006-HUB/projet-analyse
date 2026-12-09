@@ -84,10 +84,17 @@ Exécuter les notebooks dans l'ordre suivant :
 
 ## 9. Visualisations
 
+### Évolution des ventes par année
+
+![Ventes par année](figures/ventes_par_annee.png)
+
+### Effet des remises sur le profit
+
+![Profit par remise](figures/profit_par_remise.png)
+
 ### Chiffre d'affaires par région et par catégorie
 
 ![Ventes par région et catégorie](figures/ventes_region_categorie.png)
-
 ## 10. Recommandations
 
 - Limiter les remises importantes.
